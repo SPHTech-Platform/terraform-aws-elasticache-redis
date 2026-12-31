@@ -17,8 +17,8 @@ jobs:
 
   test:
     name: Terraform test
-    runs-on:
-      - platform-eng-ent-v2-dual
+    # public repo: the enterprise self-hosted runner group does not serve public repos
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
